@@ -70,4 +70,5 @@ func main() {
 		panic(err)
 	}
 	bank(data, "")
+	fmt.Println("This concludes the assignment1")
 }
